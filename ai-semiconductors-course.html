@@ -29,6 +29,10 @@
 @media(max-width:760px) { .course-gallery-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:560px) { .course-gallery-grid { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:reduce) { .course-gallery-card { transition:none; } .course-gallery-card:hover { transform:none; } }
+.student-project-row { margin:0; padding:12px 0; border-top:1px solid var(--line); color:var(--muted); font-size:.86rem; line-height:1.5; }
+.student-project-row strong { color:var(--ink); }
+.student-project-row a { color:var(--blue); white-space:nowrap; }
+.student-project-row a:hover { text-decoration:underline; }
 </style></head>
 <body><header class="site-header"><a class="brand" href="research.html"><img class="brand-icon" src="site-icon.png" alt=""><span>Khan Lab</span></a><nav class="nav"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a class="active" href="ai-semiconductors-course.html">Course:<br>AI4Semi</a><a href="news.html">News</a><a href="teaching.html">Teaching</a><a href="youtube-presentations.html">YouTube</a><a href="sponsors.html">Sponsors</a><a href="join.html">Openings</a><a class="menu-button" href="index.html"><span></span></a></nav></header>
 <main class="ai4semi-page"><h1 class="section-head">Course</h1><h2 class="page-title">AI for Semiconductor Manufacturing (ECE 8803 AI4)</h2>
@@ -216,12 +220,7 @@
   </section>
   <section class="course-section course-anchor" id="student-presentations" aria-labelledby="student-presentations-heading">
     <div class="course-heading"><h2 id="student-presentations-heading">Selected Student Projects</h2></div>
-    <article aria-labelledby="yida-presentation-heading">
-      <h3 id="yida-presentation-heading">DFT Pattern Effectiveness</h3>
-      <p>Yida Wang · <a href="mailto:ywang3325@gatech.edu">ywang3325@gatech.edu</a></p>
-      <p><a href="AI4Semi/student-presentations/Yida-Wang-DFT-Pattern-Effectiveness.pdf" target="_blank" rel="noopener">[pdf]</a> · <a href="https://youtu.be/GJ1O1dkqgko" target="_blank" rel="noopener">[YouTube recording]</a></p>
-      <p class="course-description">Uploaded with the student's permission.</p>
-    </article>
+    <p class="student-project-row"><strong>DFT Pattern Effectiveness</strong> — Yida Wang · <a href="mailto:ywang3325@gatech.edu">ywang3325@gatech.edu</a> · <a href="AI4Semi/student-presentations/Yida-Wang-DFT-Pattern-Effectiveness.pdf" target="_blank" rel="noopener">[pdf]</a> · <a href="https://youtu.be/GJ1O1dkqgko" target="_blank" rel="noopener">[YouTube recording]</a> · <span>Uploaded with the student's permission.</span></p>
   </section>
   <section class="course-section course-anchor" id="lecture-videos" aria-labelledby="lecture-videos-heading">
     <div class="course-heading"><div><h2 id="lecture-videos-heading">Watch the Lectures: AI for Semiconductor Manufacturing (ECE 8803 AI4)</h2><p>Explore all course recordings and guest lectures on YouTube.</p></div></div>
